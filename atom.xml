@@ -6,7 +6,7 @@
   <link href="https://cadenxc.com/atom.xml" rel="self"/>
   
   <link href="https://cadenxc.com/"/>
-  <updated>2026-09-15T07:00:00.000Z</updated>
+  <updated>2026-12-31T09:51:37.000Z</updated>
   <id>https://cadenxc.com/</id>
   
   <author>
@@ -15,6 +15,27 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>2026 年终总结</title>
+    <link href="https://cadenxc.com/2026/12/31/2026%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/"/>
+    <id>https://cadenxc.com/2026/12/31/2026%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/</id>
+    <published>2026-12-31T09:51:37.000Z</published>
+    <updated>2026-12-31T09:51:37.000Z</updated>
+    
+    <content type="html"><![CDATA[<p>写这篇总结之前，今年博客一共发了 12 篇，平均下来正好一个月一篇，但还是没做到每个月至少更新一次。</p><p>没能坚持下来，可能有一部分原因是我不知道该写些什么了。现在 AI 这么厉害，我写点什么好呢？感觉现在读我博客的可能大多是 AI 了。大家有什么问题，直接问 AI 就行。真要写的话，难免得借助 AI，我又有点道德负担。</p><p>AI 发展得比我想象中快多了。我对未来的很多看法都变了。最直接的感受是，我想做的那些事，可能比原来想的更难了。这就是所谓的“行业地震”？我自己也问了问 AI，得到的结论是，还是得提高自己的专业水平。还是要提升自己。</p><p>7 月底去健身房办了张卡，开始健身。健身挺好的，没什么比自己的身体健康更重要了。</p><p>和朋友去逛了北京西山的美食节，还爬了山。</p><h2 id="年度盘点"><a href="#年度盘点" class="headerlink" title="年度盘点"></a>年度盘点</h2><ul><li><strong>年度游戏</strong>　《活侠传》。我应该是今年过年那会儿玩的。先玩的是盗版，熬了个通宵，打通了几条线。后来在 Steam 上买了正版，又玩了剩下的几条线。过年那几天没睡够，得怪它。10 月更新的两条线也还不错。</li><li><strong>年度云游戏</strong>　《影之诗：超凡世界》。我玩得很少，相关视频倒是看了不少。玩了半天就觉得自己在坐牢，于是卸载了。有时候想回坑，一看它要占 20 GB，又犹豫了。玩它也找不到我玩单机游戏时的那种快乐。不过看视频还行。</li><li><strong>年度书籍</strong>　《如何找到想做的事》。这本书帮我更好地了解了自己。我确实挺喜欢图形学，喜欢写代码，也喜欢琢磨技术。我还把这本书分享给了亲戚朋友。</li><li><strong>年度播客</strong>　《超级游文化》。毫无悬念。从 2022 年开始听播客到现在，每年我听得最多、最喜欢的都是它。听超游真的很快乐。今年更新得少了些，我当然希望每周都能听到超游，不过也能理解。希望主播们越来越好。</li></ul><h2 id="去年的计划和心愿完成得怎么样了？"><a href="#去年的计划和心愿完成得怎么样了？" class="headerlink" title="去年的计划和心愿完成得怎么样了？"></a>去年的计划和心愿完成得怎么样了？</h2><ol><li><strong>顺利毕业</strong><br>顺利毕业，拿到毕业证了。</li><li><strong>找到外企或大厂的工作</strong><br>进了个小厂。</li><li><strong>提高英语水平，雅思考到 6.5 分</strong><br>雅思还没考。目前自测是 B1。真去考雅思，我猜可能也就 4 到 5 分吧，离目标还有点距离。我想，等自测能到 C1 的时候，再去考应该就挺合适了。</li><li><strong>成为 Godot 的贡献者</strong><br>Godot 这边没做什么。不过，我在 AI 的帮助下给 <a href="https://github.com/KhronosGroup/Vulkan-Samples">KhronosGroup&#x2F;Vulkan-Samples</a> 提交了<a href="https://github.com/KhronosGroup/Vulkan-Samples/pull/1578">一个修复</a>，已经合入主分支了。我想，这也算是从 0 到 1，挺不错的。</li></ol><h2 id="明年计划"><a href="#明年计划" class="headerlink" title="明年计划"></a>明年计划</h2><ul><li>读完《Real-Time Rendering》第四版，提高自己的图形学水平。</li><li>雅思考到 6.5 分。英语水平也要练到 C1。</li></ul>]]></content>
+    
+    
+    <summary type="html">今年毕业了，也开始健身了。去年给自己定的四个目标，完成了几个？</summary>
+    
+    
+    
+    
+    <category term="个人总结" scheme="https://cadenxc.com/tags/%E4%B8%AA%E4%BA%BA%E6%80%BB%E7%BB%93/"/>
+    
+    <category term="职业发展" scheme="https://cadenxc.com/tags/%E8%81%8C%E4%B8%9A%E5%8F%91%E5%B1%95/"/>
+    
+  </entry>
   
   <entry>
     <title>接入 Dear ImGui 之后，为什么还需要 UI 文档？</title>
@@ -348,9 +369,9 @@
     
     
     
-    <category term="软件工程" scheme="https://cadenxc.com/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
-    
     <category term="程序化网格" scheme="https://cadenxc.com/tags/%E7%A8%8B%E5%BA%8F%E5%8C%96%E7%BD%91%E6%A0%BC/"/>
+    
+    <category term="软件工程" scheme="https://cadenxc.com/tags/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/"/>
     
   </entry>
   
@@ -468,25 +489,6 @@
     <category term="Unreal Engine" scheme="https://cadenxc.com/tags/Unreal-Engine/"/>
     
     <category term="程序化网格" scheme="https://cadenxc.com/tags/%E7%A8%8B%E5%BA%8F%E5%8C%96%E7%BD%91%E6%A0%BC/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>哲学和心理学书籍推荐</title>
-    <link href="https://cadenxc.com/2025/07/12/%E5%93%B2%E5%AD%A6%E5%92%8C%E5%BF%83%E7%90%86%E5%AD%A6%E4%B9%A6%E7%B1%8D%E6%8E%A8%E8%8D%90/"/>
-    <id>https://cadenxc.com/2025/07/12/%E5%93%B2%E5%AD%A6%E5%92%8C%E5%BF%83%E7%90%86%E5%AD%A6%E4%B9%A6%E7%B1%8D%E6%8E%A8%E8%8D%90/</id>
-    <published>2025-07-12T09:41:24.000Z</published>
-    <updated>2025-07-12T09:41:24.000Z</updated>
-    
-    <content type="html"><![CDATA[<h2 id="哲学"><a href="#哲学" class="headerlink" title="哲学"></a>哲学</h2><p>哲学通识课：<a href="https://book.douban.com/subject/27172839/">《苏菲的世界》</a></p><p>我个人比较喜欢斯多葛主义，下面列出我看过的相关书籍：</p><ul><li><a href="https://book.douban.com/subject/25867570/">《人生的智慧》</a></li><li><a href="https://book.douban.com/subject/5330333/">《活出生命的意义》</a></li><li><a href="https://book.douban.com/subject/36028579/">《斯多葛生活哲学》</a></li><li><a href="https://book.douban.com/subject/30313414/">《沉思录》</a></li><li><a href="https://book.douban.com/subject/27167270/">《像哲学家一样生活》</a></li><li><a href="https://book.douban.com/subject/36928235/">《障碍是道路》</a><br>可以在这个<a href="https://www.douban.com/doulist/151103535/">斯多葛主义书单</a>可以看看还有什么其它书。</li></ul><h2 id="心理学"><a href="#心理学" class="headerlink" title="心理学"></a>心理学</h2><p>这个和脑科学或者其他概念我不太好划分，有些可以放在其他分类里。这里就推这些吧。</p><p><a href="https://book.douban.com/subject/5330333/">《活出生命的意义》</a><br><a href="https://book.douban.com/subject/1775691/">《少有人走的路》</a><br><a href="https://book.douban.com/subject/30124849/">《改变的历程》</a><br><a href="https://book.douban.com/subject/26296636/">《心理控制方法》</a><br><a href="https://book.douban.com/subject/2368126/">《思考致富》</a><br><a href="https://book.douban.com/subject/30396172/">《论人的成长》</a></p>]]></content>
-    
-    
-    <summary type="html">书籍推荐</summary>
-    
-    
-    
-    
-    <category term="阅读" scheme="https://cadenxc.com/tags/%E9%98%85%E8%AF%BB/"/>
     
   </entry>
   
